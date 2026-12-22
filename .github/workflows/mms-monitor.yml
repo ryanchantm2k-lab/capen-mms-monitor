@@ -49,7 +49,7 @@ jobs:
           const testAlert = process.env.CAPEN_MONITOR_TEST === 'true';
           const headers = { Authorization: `Bearer ${value}` };
           if (testAlert) headers['X-Capen-Monitor-Test'] = '1';
-          const response = await fetch('https://lesson-slots.vercel.app/api/mms-sync/monitor', {
+          const response = await fetch('https://capen-lesson-slots.netlify.app/api/mms-sync/monitor', {
             method: 'POST', headers,
             signal: AbortSignal.timeout(45000), redirect: 'error',
           });
